@@ -1,0 +1,163 @@
+* {
+  margin: 2px;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root{
+    --font-cursor-gothic: "CursorGothic",system-ui,Helvetica Neue,Helvetica,Arial,sans-serif;
+    --text-sm: .875rem;
+    --text-base: 1rem;
+    --leading-normal: 1.5;
+    --leading-tight: 1;
+    --font-weight-regular: 400;
+    --border-radius-sm: 4px;
+    --border-radius-regular: 3.40282e38px;
+}
+
+body {
+  background-color: #14120b;
+  color: #ffffff;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  padding: 0,15px;
+}
+
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* padding: 10px; */
+  font-size: 14px;
+  font-weight: 500;
+
+}
+
+.links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 100; 
+   padding: 10px;
+   font-size: 10px;
+}
+
+.links a:hover {
+  color: #7b7b7b;
+   
+}
+
+.links {
+  display: flex;
+  gap: 12px;   /* THIS controls spacing */
+}
+
+.intro h1 {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.1;
+  /* letter-spacing: -0.02em; */
+  margin-top: 10px;
+  padding: 10px;
+}
+
+.download-button{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 10px ;
+    background-color: #f2f2f2;
+    color: rgb(0, 0, 0);
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.header {     
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 50;
+  padding: 0;           
+  border-bottom: 1px solid #1f2933;
+}
+.intro{
+    padding: 84px 15px 50.4px 15px;
+}
+.note {
+  display: flex;
+  justify-content: center;
+  border-radius: 12px;
+  align-items: center;
+  margin-left: 40px;
+   width: 100%;
+  
+}
+
+.hero-image {
+  width: 100%;
+  max-width: 1000px;
+  height: 1020px;          /* 👈 let image breathe */
+   border-radius: 12px; 
+   height: 1020px;    
+}
+.sample {
+  display: flex;
+  justify-content: center;
+   align-items: center;
+  padding: 50px 15px;
+  text-align: center;
+}
+.cards{
+  list-style: none;
+  display: grid;
+  justify-content: center;
+  padding: 20px 15px;
+  margin: 0;
+  grid-template-columns: repeat(8, minmax(90px, 1fr));
+  gap: 12px;
+}
+
+.cards li{
+  display: grid;
+  place-items: center;
+  padding: 14px 12px;
+  border-radius: 10px;
+  background: #2a2a2a;
+  border: 1px solid #3a3a3a; 
+  font-size: 12px;
+  letter-spacing: 0.04em;
+}
+
+.agent {
+  margin-top: 100px;
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  gap: 32px;
+  padding: 50px 15px;
+}
+
+.image1 {
+  flex: 0 0 520px;
+}
+
+.agent-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+}
+
+.agent-text {
+  flex: 1;
+  text-align: left;
+}
