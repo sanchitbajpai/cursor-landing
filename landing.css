@@ -26,8 +26,7 @@ body {
 .navbar {
   display: flex;
   justify-content: space-between;
-  align-items: center;
-  /* padding: 10px; */
+  align-items: center; 
   font-size: 14px;
   font-weight: 500;
 
@@ -83,9 +82,6 @@ body {
   color: white;
 }
 
-/* .logo img {
-  filter: brightness(0) invert(1);
-} */
 
 .header {     
   position: fixed;
@@ -143,6 +139,15 @@ body {
   letter-spacing: 0.04em;
 }
 
+.cards li img {
+  max-width: 90px;
+  max-height: 28px;
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
 .agent {
   margin-top: 100px;
   display: flex;
@@ -168,8 +173,7 @@ body {
 }
 
 .agent-text {
-  /* flex: 1; */
-  text-align: left;
+   text-align: left;
 }
 
 .feature2 {
@@ -226,6 +230,35 @@ body {
   min-height: 160px;
 }
 
+.testimonial-text {
+  margin-bottom: 16px;
+}
+
+.testimonial-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.testimonial-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  object-fit: cover;
+  flex: 0 0 36px;
+}
+
+.testimonial-name {
+  font-weight: 600;
+  margin: 0;
+}
+
+.testimonial-role {
+  color: #bfbfbf;
+  margin: 0;
+  font-size: 12px;
+}
+
 .frontier-section {
   margin-top: 80px;
   padding: 0 15px 80px;
@@ -235,7 +268,7 @@ body {
   margin-bottom: 24px;
   font-size: 22px;
   font-weight: 600;
-  text-align: center;
+  text-align: left;
 }
 
 .frontier-grid {
@@ -279,7 +312,7 @@ body {
   margin-bottom: 24px;
   font-size: 22px;
   font-weight: 600;
-  text-align: center;
+  text-align: left;
 }
 
 .changelog-grid {
@@ -300,8 +333,8 @@ body {
   color: #e6e6e6;
   min-height: 140px;
   gap: 8px;
-  /* margin: 5px; */
-}
+ }
+
 .version-pill {
   display: inline-flex;
   align-items: center;
@@ -507,8 +540,7 @@ body {
   background: #373736;
   border: 1px solid rgba(237, 236, 236, 0.08);
   border-radius: 999px;
-  /* padding: 3px; */
-  gap: 0px;
+   gap: 0px;
 }
 
 .toggle-btn {
