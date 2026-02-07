@@ -3,15 +3,16 @@
   padding: 0;
   box-sizing: border-box;
 }
-:root{
-    --font-cursor-gothic: "CursorGothic",system-ui,Helvetica Neue,Helvetica,Arial,sans-serif;
-    --text-sm: .875rem;
-    --text-base: 1rem;
-    --leading-normal: 1.5;
-    --leading-tight: 1;
-    --font-weight-regular: 400;
-    --border-radius-sm: 4px;
-    --border-radius-regular: 3.40282e38px;
+
+:root {
+  --font-cursor-gothic: "CursorGothic", system-ui, Helvetica Neue, Helvetica, Arial, sans-serif;
+  --text-sm: .875rem;
+  --text-base: 1rem;
+  --leading-normal: 1.5;
+  --leading-tight: 1;
+  --font-weight-regular: 400;
+  --border-radius-sm: 4px;
+  --border-radius-regular: 3.40282e38px;
 }
 
 body {
@@ -21,15 +22,13 @@ body {
   padding: 0;
 }
 
-
-
+/* ===== Navigation ===== */
 .navbar {
   display: flex;
   justify-content: space-between;
-  align-items: center; 
+  align-items: center;
   font-size: 14px;
   font-weight: 500;
-
 }
 
 .links a {
@@ -61,16 +60,16 @@ body {
   line-height: var(--leading-tight);
 }
 
-.download-button{
-    margin-top: 20px;
-    margin-bottom: 20px;
-    padding: 10px ;
-    background-color: #f2f2f2;
-    color: rgb(0, 0, 0);
-    border: none;
-    border-radius: 20px;
-    cursor: pointer;
-    font-size: 12px;
+.download-button {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  padding: 10px;
+  background-color: #f2f2f2;
+  color: rgb(0, 0, 0);
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 12px;
 }
 
 .logo {
@@ -82,18 +81,31 @@ body {
   color: white;
 }
 
+header {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: 50;
+  border-bottom: 1px solid #1f2933;
+  background-color: #14120b;
+}
 
-.header {     
+.header {
   position: fixed;
   top: 0;
   left: 0;
   width: 100%;
   z-index: 50;
-  padding: 0;           
+  padding: 0;
   border-bottom: 1px solid #1f2933;
 }
-.intro{
-    padding: 84px 15px 50.4px 15px;
+
+/* ===== Link Text Utility ===== */
+.link-text {
+  color: #f54e00;
+}
+.intro {
+  padding: 84px 15px 50.4px 15px;
 }
 .note {
   display: flex;
@@ -114,11 +126,11 @@ body {
 .sample {
   display: flex;
   justify-content: center;
-   align-items: center;
+  align-items: center;
   padding: 50px 15px;
   text-align: center;
 }
-.cards{
+.cards {
   list-style: none;
   display: grid;
   justify-content: center;
@@ -128,13 +140,13 @@ body {
   gap: 12px;
 }
 
-.cards li{
+.cards li {
   display: grid;
   place-items: center;
   padding: 14px 12px;
   border-radius: 10px;
   background: #2a2a2a;
-  border: 1px solid #3a3a3a; 
+  border: 1px solid #3a3a3a;
   font-size: 12px;
   letter-spacing: 0.04em;
 }
@@ -173,7 +185,7 @@ body {
 }
 
 .agent-text {
-   text-align: left;
+  text-align: left;
 }
 
 .feature2 {
@@ -333,7 +345,7 @@ body {
   color: #e6e6e6;
   min-height: 140px;
   gap: 8px;
- }
+}
 
 .version-pill {
   display: inline-flex;
@@ -348,6 +360,11 @@ body {
   font-weight: 600;
   line-height: 1;
   letter-spacing: 0.3px;
+}
+
+.changelog-link {
+  color: #f54e00;
+  font-size: 14px;
 }
 
 .team-section {
@@ -425,7 +442,6 @@ body {
   color: #edecec;
   line-height: 1.6;
   font-size: 14px;
-  
 }
 
 .highlight-meta {
